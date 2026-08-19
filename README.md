@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/iagent-windows-banner.svg" alt="iAgent Windows" width="100%" />
+</p>
+
 # iAgent Windows
 
 **iAgent Windows** is a desktop-native ambient AI agent for Windows. It combines a Python/PySide6 desktop dock with a Rust agent runtime so the assistant can listen, observe screen context, queue work, run safe local tools, manage background tasks, and optionally keep a personal ambient daemon alive between sessions.
