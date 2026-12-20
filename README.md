@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/iagent-windows-banner.svg" alt="iAgent Windows" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="iAgent Windows" width="100%" />
 </p>
 
 # iAgent Windows
