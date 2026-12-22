@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "iagent-proxy",
   "private": true,
   "scripts": {
@@ -6,6 +6,6 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "wrangler": "^4.92.0"
+    "wrangler": "^4.176.2"
   }
 }
