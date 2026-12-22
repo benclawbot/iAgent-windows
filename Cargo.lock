@@ -2322,7 +2322,7 @@ dependencies = [
  "suggestion-engine",
  "tar",
  "tempfile",
- "thiserror 1.0.69",
+ "thiserror 2.0.18",
  "tikv-jemalloc-ctl",
  "tikv-jemalloc-sys",
  "tikv-jemallocator",
@@ -2343,7 +2343,7 @@ dependencies = [
 name = "iagent-agent-runtime"
 version = "0.1.0"
 dependencies = [
- "thiserror 1.0.69",
+ "thiserror 2.0.18",
  "tokio",
 ]
 
