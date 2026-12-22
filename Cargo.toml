@@ -127,7 +127,7 @@ iagent-import-core = { path = "crates/iagent-import-core" }
 # OAuth
 base64 = "0.22"
 sha2 = "0.10"
-rand = "0.9.3"
+rand = "0.10.5"
 hex = "0.4"
 url = "2"
 open = "5"               # Open URLs in browser
